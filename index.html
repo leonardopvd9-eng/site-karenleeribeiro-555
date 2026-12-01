@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karen Lee Ribeiro | Nails Designer em Ribeirão Preto</title>
+<meta name="description" content="Especializada em alongamento, manutenção e estética das unhas em Ribeirão Preto. Agende seu horário com Karen Lee Ribeiro.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        display: ['"Playfair Display"', 'serif'],
+        sans: ['Poppins', 'sans-serif']
+      },
+      colors: {
+        rose: {
+          50: '#fff5f7', 100: '#ffe4ea', 200: '#fbc6d3', 300: '#f5a0b6',
+          400: '#ec7898', 500: '#d9507a', 600: '#bf3562'
+        },
+        nude: { 50: '#fbf6f2', 100: '#f4e9e0', 200: '#e8d3c3' },
+        gold: { 400: '#d4af6a', 500: '#c19a4f' },
+        ink: '#2b1d22'
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  .fade-up { opacity: 0; transform: translateY(24px); transition: all .8s ease; }
+  .fade-up.show { opacity: 1; transform: none; }
+  @keyframes pulseRing {
+    0% { box-shadow: 0 0 0 0 rgba(37,211,102,.55); }
+    70% { box-shadow: 0 0 0 18px rgba(37,211,102,0); }
+    100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+  }
+  .wa-pulse { animation: pulseRing 2s infinite; }
+</style>
+</head>
+<body class="font-sans text-ink bg-nude-50 antialiased">
+
+<!-- Header -->
+<header class="fixed top-0 inset-x-0 z-40 bg-white/80 backdrop-blur-md shadow-sm">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#inicio" class="font-display text-xl font-semibold text-rose-600">Karen Lee <span class="text-gold-500">Nails</span></a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a href="#servicos" class="hover:text-rose-500 transition">Serviços</a>
+      <a href="#sobre" class="hover:text-rose-500 transition">Sobre</a>
+      <a href="#diferenciais" class="hover:text-rose-500 transition">Diferenciais</a>
+      <a href="#depoimentos" class="hover:text-rose-500 transition">Depoimentos</a>
+      <a href="#contato" class="bg-rose-500 hover:bg-rose-600 text-white px-5 py-2 rounded-full transition shadow-md">Agendar</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden p-2" aria-label="Abrir menu">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-rose-100 px-5 py-4 space-y-3 text-sm font-medium">
+    <a href="#servicos" class="block">Serviços</a>
+    <a href="#sobre" class="block">Sobre</a>
+    <a href="#diferenciais" class="block">Diferenciais</a>
+    <a href="#depoimentos" class="block">Depoimentos</a>
+    <a href="#contato" class="block text-rose-600">Agendar</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="inicio" class="relative min-h-screen flex items-center pt-16">
+  <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1920&q=80" alt="Unhas decoradas com esmaltação em gel" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/60 to-rose-500/20"></div>
+  <div class="relative max-w-6xl mx-auto px-5 py-20">
+    <span class="inline-block text-xs tracking-[0.3em] uppercase text-gold-400 mb-5">Nails Designer · Ribeirão Preto</span>
+    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight max-w-3xl">Transforme Suas Unhas em Verdadeiras Obras de Arte</h1>
+    <p class="mt-6 text-lg sm:text-xl text-white/85 max-w-xl font-light">Especializada em alongamento, manutenção e estética das unhas.</p>
+    <a href="https://wa.me/5516996101128?text=Ol%C3%A1%20Karen!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" class="inline-block mt-9 bg-rose-500 hover:bg-rose-600 text-white font-semibold px-8 py-4 rounded-full shadow-xl shadow-rose-500/30 transition transform hover:-translate-y-1">Agende Seu Horário Agora!</a>
+  </div>
+</section>
+
+<!-- Serviços -->
+<section id="servicos" class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center mb-16 fade-up">
+      <div class="w-16 h-1 bg-gold-400 mx-auto mb-5 rounded"></div>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold">Nossos Serviços Exclusivos</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+      <article class="fade-up group bg-nude-50 rounded-3xl p-8 shadow-sm hover:shadow-xl transition hover:-translate-y-1 border border-nude-100">
+        <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-500 flex items-center justify-center mb-5 group-hover:bg-rose-500 group-hover:text-white transition">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5L12 3z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-semibold mb-3">Alongamento de Unhas</h3>
+        <p class="text-ink/70 text-sm leading-relaxed">Transforme suas unhas com técnicas de molde F1 e reconstrução em gel que garantem durabilidade e beleza.</p>
+      </article>
+      <article class="fade-up group bg-nude-50 rounded-3xl p-8 shadow-sm hover:shadow-xl transition hover:-translate-y-1 border border-nude-100">
+        <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-500 flex items-center justify-center mb-5 group-hover:bg-rose-500 group-hover:text-white transition">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c3 4 6 7 6 11a6 6 0 11-12 0c0-4 3-7 6-11z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-semibold mb-3">Banho de Gel</h3>
+        <p class="text-ink/70 text-sm leading-relaxed">Hidratante e revitalizante, o banho de gel proporciona unhas saudáveis e bem cuidadas.</p>
+      </article>
+      <article class="fade-up group bg-nude-50 rounded-3xl p-8 shadow-sm hover:shadow-xl transition hover:-translate-y-1 border border-nude-100">
+        <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-500 flex items-center justify-center mb-5 group-hover:bg-rose-500 group-hover:text-white transition">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.5 3l1 3m-6 3l3 1m10-6l-2 2.5M7 21l9-9 3 3-9 9-3-3z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-semibold mb-3">Esmaltação em Gel</h3>
+        <p class="text-ink/70 text-sm leading-relaxed">Cores vibrantes e brilho intenso que duram por semanas sem lascar.</p>
+      </article>
+      <article class="fade-up group bg-nude-50 rounded-3xl p-8 shadow-sm hover:shadow-xl transition hover:-translate-y-1 border border-nude-100">
+        <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-500 flex items-center justify-center mb-5 group-hover:bg-rose-500 group-hover:text-white transition">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v6h6M20 20v-6h-6M20 10a8 8 0 00-14-3M4 14a8 8 0 0014 3"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-semibold mb-3">Manutenção de Unhas</h3>
+        <p class="text-ink/70 text-sm leading-relaxed">Mantenha suas unhas sempre impecáveis com nosso serviço de manutenção regular.</p>
+      </article>
+      <article class="fade-up group bg-nude-50 rounded-3xl p-8 shadow-sm hover:shadow-xl transition hover:-translate-y-1 border border-nude-100 sm:col-span-2 lg:col-span-1">
+        <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-500 flex items-center justify-center mb-5 group-hover:bg-rose-500 group-hover:text-white transition">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.3 6.3a4.5 4.5 0 016.4 0L12 7.6l1.3-1.3a4.5 4.5 0 116.4 6.4L12 20.5l-7.7-7.8a4.5 4.5 0 010-6.4z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-semibold mb-3">Manicure e Pedicure</h3>
+        <p class="text-ink/70 text-sm leading-relaxed">Cuidados completos para suas mãos e pés, com todo carinho e atenção que você merece.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Sobre -->
+<section id="sobre" class="py-24 bg-nude-100">
+  <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="relative fade-up">
+      <div class="absolute -top-4 -left-4 w-full h-full rounded-3xl border-2 border-gold-400"></div>
+      <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1000&q=80" alt="Manicure aplicando esmalte em cliente" class="relative rounded-3xl shadow-2xl w-full h-[460px] object-cover" loading="lazy">
+    </div>
+    <div class="fade-up">
+      <span class="text-xs tracking-[0.3em] uppercase text-gold-500">Sobre</span>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold mt-3 mb-6">Conheça Karen Lee Ribeiro</h2>
+      <p class="text-ink/75 leading-relaxed text-lg">Sou Karen, especialista em nails design com anos de experiência na arte de embelezar unhas. Minha paixão é proporcionar a cada cliente uma experiência única, que realce sua identidade e beleza. Cada detalhe conta e tenho técnicas exclusivas para cada tipo de unha. Estou localizada em Ribeirão Preto e pronta para transformar sua experiência em algo memorável.</p>
+      <a href="#contato" class="inline-block mt-8 text-rose-600 font-semibold border-b-2 border-rose-300 hover:border-rose-600 transition">Fale comigo →</a>
+    </div>
+  </div>
+</section>
+
+<!-- Diferenciais -->
+<section id="diferenciais" class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center mb-16 fade-up">
+      <div class="w-16 h-1 bg-gold-400 mx-auto mb-5 rounded"></div>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold">Por que Escolher Nossos Serviços?</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-6">
+      <div class="fade-up flex gap-5 p-7 rounded-3xl bg-rose-50 shadow-sm hover:shadow-lg transition">
+        <div class="shrink-0 w-12 h-12 rounded-full bg-rose-500 text-white flex items-center justify-center font-display text-lg">1</div>
+        <div><h3 class="font-display text-xl font-semibold mb-2">Qualidade Superior</h3><p class="text-ink/70 text-sm leading-relaxed">Utilizamos apenas produtos de alta qualidade e técnicas avançadas para garantir resultados excepcionais.</p></div>
+      </div>
+      <div class="fade-up flex gap-5 p-7 rounded-3xl bg-rose-50 shadow-sm hover:shadow-lg transition">
+        <div class="shrink-0 w-12 h-12 rounded-full bg-rose-500 text-white flex items-center justify-center font-display text-lg">2</div>
+        <div><h3 class="font-display text-xl font-semibold mb-2">Ambiente Aconchegante</h3><p class="text-ink/70 text-sm leading-relaxed">Criamos um espaço acolhedor onde você pode relaxar e se sentir à vontade.</p></div>
+      </div>
+      <div class="fade-up flex gap-5 p-7 rounded-3xl bg-rose-50 shadow-sm hover:shadow-lg transition">
+        <div class="shrink-0 w-12 h-12 rounded-full bg-rose-500 text-white flex items-center justify-center font-display text-lg">3</div>
+        <div><h3 class="font-display text-xl font-semibold mb-2">Atendimento Personalizado</h3><p class="text-ink/70 text-sm leading-relaxed">Cada cliente é único e merece um tratamento especial e individualizado.</p></div>
+      </div>
+      <div class="fade-up flex gap-5 p-7 rounded-3xl bg-rose-50 shadow-sm hover:shadow-lg transition">
+        <div class="shrink-0 w-12 h-12 rounded-full bg-rose-500 text-white flex items-center justify-center font-display text-lg">4</div>
+        <div><h3 class="font-display text-xl font-semibold mb-2">Resultados Duradouros</h3><p class="text-ink/70 text-sm leading-relaxed">Nossas técnicas garantem que suas unhas fiquem lindas e bem cuidadas por muito mais tempo.</p></div>
+      </div>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mt-14 fade-up">
+      <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=80" alt="Unhas elegantes com esmalte rosa" class="rounded-2xl h-56 w-full object-cover shadow-md" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=800&q=80" alt="Nail art delicada" class="rounded-2xl h-56 w-full object-cover shadow-md" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=800&q=80" alt="Esmaltação em cores vibrantes" class="rounded-2xl h-56 w-full object-cover shadow-md col-span-2 md:col-span-1" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Depoimentos -->
+<section id="depoimentos" class="py-24 bg-gradient-to-b from-nude-100 to-rose-50">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center mb-16 fade-up">
+      <div class="w-16 h-1 bg-gold-400 mx-auto mb-5 rounded"></div>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold">O que Nossos Clientes Dizem</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-7">
+      <figure class="fade-up bg-white rounded-3xl p-8 shadow-lg">
+        <div class="text-gold-400 text-lg mb-4">★★★★★</div>
+        <blockquote class="italic text-ink/80 leading-relaxed">"As unhas da Karen sempre são um sucesso! Sou constantemente elogiada!"</blockquote>
+        <figcaption class="mt-6 font-semibold text-rose-600">— Ana Souza</figcaption>
+      </figure>
+      <figure class="fade-up bg-white rounded-3xl p-8 shadow-lg md:-translate-y-4">
+        <div class="text-gold-400 text-lg mb-4">★★★★★</div>
+        <blockquote class="italic text-ink/80 leading-relaxed">"A experiência é incrível desde o agendamento até o serviço final!"</blockquote>
+        <figcaption class="mt-6 font-semibold text-rose-600">— Maria Oliveira</figcaption>
+      </figure>
+      <figure class="fade-up bg-white rounded-3xl p-8 shadow-lg">
+        <div class="text-gold-400 text-lg mb-4">★★★★★</div>
+        <blockquote class="italic text-ink/80 leading-relaxed">"Não troco o atendimento da Karen por nada! Profissionalismo e perfeição!"</blockquote>
+        <figcaption class="mt-6 font-semibold text-rose-600">— Juliana Costa</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Contato -->
+<section id="contato" class="relative py-24">
+  <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1920&q=80" alt="" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
+  <div class="absolute inset-0 bg-gradient-to-br from-rose-600/90 to-ink/90"></div>
+  <div class="relative max-w-3xl mx-auto px-5 text-center text-white fade-up">
+    <h2 class="font-display text-3xl sm:text-5xl font-bold leading-tight">Pronta para Ter Unhas Deslumbrantes?</h2>
+    <p class="mt-5 text-lg text-white/85 font-light">Entre em contato e agende seu horário.</p>
+    <p class="mt-8 text-sm uppercase tracking-widest text-gold-400">Telefone</p>
+    <a href="tel:+5516996101128" class="text-3xl font-display font-semibold hover:text-gold-400 transition">16 99610-1128</a>
+    <div class="mt-10">
+      <a href="https://wa.me/5516996101128?text=Ol%C3%A1%20Karen!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" class="inline-block bg-white text-rose-600 font-semibold px-9 py-4 rounded-full shadow-2xl hover:bg-gold-400 hover:text-white transition transform hover:-translate-y-1">Agende Seu Horário</a>
+    </div>
+  </div>
+</section>
+
+<!-- Rodapé -->
+<footer class="bg-ink text-white/80 py-14">
+  <div class="max-w-6xl mx-auto px-5 text-center">
+    <p class="font-display text-2xl text-white mb-3">Karen Lee <span class="text-gold-400">Nails</span></p>
+    <p class="max-w-md mx-auto text-sm font-light">Mantenha-se conectada! Siga nossas redes sociais e acompanhe as novidades.</p>
+    <div class="flex justify-center gap-4 mt-6">
+      <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="w-11 h-11 rounded-full bg-white/10 hover:bg-rose-500 flex items-center justify-center transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      </a>
+      <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="w-11 h-11 rounded-full bg-white/10 hover:bg-rose-500 flex items-center justify-center transition">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.5-3.3h-3.2V8.6c0-.9.4-1.7 1.8-1.7h1.5V4.1c-.3 0-1.3-.1-2.4-.1-2.5 0-4.1 1.5-4.1 4.2v2.5H7.5V14h2.8v8h3.2z"/></svg>
+      </a>
+      <a href="https://wa.me/5516996101128" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-11 h-11 rounded-full bg-white/10 hover:bg-green-500 flex items-center justify-center transition">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.2 14.1c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.3.400-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.100.200.100.800-.1 1.400z"/></svg>
+      </a>
+    </div>
+    <p class="mt-10 text-xs text-white/40">© 2025 Karen Lee Ribeiro · Nails Designer · Ribeirão Preto, SP. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- WhatsApp flutuante -->
+<a href="https://wa.me/5516996101128?text=Ol%C3%A1%20Karen!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Fale pelo WhatsApp" class="wa-pulse fixed bottom-5 right-5 z-50 w-16 h-16 rounded-full bg-[#25D366] hover:bg-[#1ebe5a] text-white flex items-center justify-center shadow-2xl transition transform hover:scale-110">
+  <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.3.400-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg>
+</a>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); observer.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
